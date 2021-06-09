@@ -58,4 +58,5 @@ Based on where the user is, we will be able to suggest different statements, exp
 
 
 ## Unsolved challenges
-- visual indicators in empty lists, or empty function definitions to let the user know that they can add more items to the list, or more arguments
+- Visual indicators in empty lists, or empty function definitions to let the user know that they can add more items to the list, or more arguments
+- When and how should the drop-down menu for suggestions be shown? on every click? on every click on an empty hole and empty line? what about arrow key navigations?
