@@ -25,6 +25,11 @@ When filling in expressions, sometimes the user might start with an incorrect ty
 ### Adding Using Keyboard
 With the help of the suggestion system the user is able to add code-constructs, call functions, create variables, fill-in expressions and more. This will also ensure that no incorrect characters are inputted. 
 
+#### The Suggestion Menu/Drop-down:
+- opens up when the user clicks on an empty line, or an empty hole, or presses `Ctrl + Space`
+- contains addable code constructs and modifications that could be done to 
+- the UI design: will use a tree UI as it its easier to use compared to wizard menus (how would they go back if went through the wrong wizard)
+
 Based on where the user is, we will be able to suggest different statements, expressions and etc.:
 
 #### Beginning of Lines (New Statements):
