@@ -55,6 +55,13 @@ Based on where the user is, we will be able to suggest different statements, exp
 - unary operators (`+` and `-`)
 - binary operators after an existing left operand/expression (e.g. `... + b`)
 
+## Toolbox and Typing Consistency:
+- we need to have parenthesis:
+ - every op could have parenthesis similar to blocks-based languages. However, in BBPLs, the user is able to move these around and do interesting things with them.
+ - `((5 in x) and ☐)|` => pressing `+` => `(((5 in x) and ☐) + ⏹)`
+ - `((|(5 in x) and ☐) + ☐)` => pressing delete => `((⏹ and ☐) + ☐)`
+ - `((☐ and ⏹) + ☐)` => pressing `+` => `((☐ and (⏹ + ☐)) + ☐)`
+ - `if ⏹ :` => inserting a variable named `count` => `if count| :` => pressing the `>` sign => `if (count > ⏹) :`
 
 ## Selecting
 
