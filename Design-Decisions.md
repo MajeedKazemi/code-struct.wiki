@@ -59,6 +59,7 @@ Based on where the user is, we will be able to suggest different statements, exp
 - we need to have parenthesis:
  - every op could have parenthesis similar to blocks-based languages. However, in BBPLs, the user is able to move these around and do interesting things with them.
 - binary ops:
+  - `print(123|)` => pressing `+` => `print((123 + ⏹))` => how does the user get back to just having `print(123)`? => 
   - `((5 in x) and ☐)|` => pressing `+` => `(((5 in x) and ☐) + ⏹)`
   - `((|(5 in x) and ☐) + ☐)` => pressing delete => `((⏹ and ☐) + ☐)`
   - `((☐ and ⏹) + ☐)` => pressing `+` => `((☐ and (⏹ + ☐)) + ☐)`
@@ -66,7 +67,8 @@ Based on where the user is, we will be able to suggest different statements, exp
   - at `if (count > ⏹) :` => lets say the user wants to change the operator => they have to move the cursor to the end of the parenthesis and press backspace, so: `if (count > ☐)| :` => backspace => `if ⏹ :`
   - we could also add a right-click event for operators that would open up the suggestion menu with valid changes of the operator.
 - unary ops:
-  - at `if ((count < 10) and (|(count - 5) >= 10)): ` => inserting `not` => 
+  - at `(|(count - 5) >= 10))` => inserting `not` => `(not((count - 5)) >= 10))`
+  - 
 
 ## Selecting
 
