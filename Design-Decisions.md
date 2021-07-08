@@ -58,10 +58,15 @@ Based on where the user is, we will be able to suggest different statements, exp
 ## Toolbox and Typing Consistency:
 - we need to have parenthesis:
  - every op could have parenthesis similar to blocks-based languages. However, in BBPLs, the user is able to move these around and do interesting things with them.
- - `((5 in x) and ☐)|` => pressing `+` => `(((5 in x) and ☐) + ⏹)`
- - `((|(5 in x) and ☐) + ☐)` => pressing delete => `((⏹ and ☐) + ☐)`
- - `((☐ and ⏹) + ☐)` => pressing `+` => `((☐ and (⏹ + ☐)) + ☐)`
- - `if ⏹ :` => inserting a variable named `count` => `if count| :` => pressing the `>` sign => `if (count > ⏹) :`
+- binary ops:
+  - `((5 in x) and ☐)|` => pressing `+` => `(((5 in x) and ☐) + ⏹)`
+  - `((|(5 in x) and ☐) + ☐)` => pressing delete => `((⏹ and ☐) + ☐)`
+  - `((☐ and ⏹) + ☐)` => pressing `+` => `((☐ and (⏹ + ☐)) + ☐)`
+  - `if ⏹ :` => inserting a variable named `count` => `if count| :` => pressing the `>` sign => `if (count > ⏹) :`
+  - at `if (count > ⏹) :` => lets say the user wants to change the operator => they have to move the cursor to the end of the parenthesis and press backspace, so: `if (count > ☐)| :` => backspace => `if ⏹ :`
+  - we could also add a right-click event for operators that would open up the suggestion menu with valid changes of the operator.
+- unary ops:
+  - at `if ((count < 10) and (|(count - 5) >= 10)): ` => inserting `not` => 
 
 ## Selecting
 
