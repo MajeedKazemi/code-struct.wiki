@@ -70,6 +70,17 @@ Based on where the user is, we will be able to suggest different statements, exp
   - at `(|(count - 5) >= 10))` => inserting `not` => `(not((count - 5)) >= 10))`
   - 
 
+## User-Defined Items (Variables, Functions and Classes) and Hierarchical Menus in the toolbox:
+- Scope-aware box for User-defined items: it will simply display all user-defined variables in the current scope (based on the user's current focused navigation) in a box within the toolbox.
+- Each variable should have a type (or a list of types if it is ambiguous at a particular navigation point)
+- Clicking on each variable opens up a hierarchical menu that contains all of the actions associated with that particular button based on its type at that point:
+  - accessing variables or indexing list variables
+  - reassignments (`foo = ---`)
+  - other list method calls (such as `.append()`)
+  - string method calls on a string variable
+- Note that we will also allow users to perform interesting draft-mode keyboard based actions with variables:
+  - start with variable at the beginning of a line => immediately show the suggestion menu on what the user wants to do with it
+
 ## Selecting
 
 
