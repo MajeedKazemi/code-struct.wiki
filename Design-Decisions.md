@@ -22,6 +22,9 @@
 ### Draft Mode
 When filling in expressions, sometimes the user might start with an incorrect type (e.g. a number in a condition). In these cases, the system will automatically move into draft mode, becoming yellow but allowing the user to finalize their edit so that the final expression would evaluate into the required type.
 
+### Unconstrained Typing Mode
+Users can enter an unconstrained typing box at the place that they're coding in which they could freely type and only has syntax highlighting and vs-code-level linting and error highlighting. When the user focuses off of this unconstrained typing box, the code will be transformed into our own AST.
+
 ### Adding Using Keyboard
 With the help of the suggestion system the user is able to add code-constructs, call functions, create variables, fill-in expressions and more. This will also ensure that no incorrect characters are inputted. 
 
