@@ -84,6 +84,12 @@ Based on where the user is, we will be able to suggest different statements, exp
 - Note that we will also allow users to perform interesting draft-mode keyboard based actions with variables:
   - start with variable at the beginning of a line => immediately show the suggestion menu on what the user wants to do with it
 
+
+### imports
+- in the case that we add new functions from different modules that require to be imported, lets not use cascaded menus and have everything in the toolbox (similar to Scratch - and in the case of a cluttering the UI, we can simply just add expand/drop-down buttons)
+
+
+
 ## Selecting
 
 
